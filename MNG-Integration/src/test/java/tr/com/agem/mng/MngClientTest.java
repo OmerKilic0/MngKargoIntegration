@@ -28,9 +28,9 @@ public class MngClientTest {
 		System.setProperty("profile", "live");
 	}
 	
-	String customerNumber = "20474979";
-	String password = "2047497911";
-	String token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyMDQ3NDk3OSIsImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IlVzZXIiLCJqdGkiOiI4YWRkMDczMi0wMWEwLTQzOTItYTFlNC05MGVmZjAwNTk3ODQiLCJleHAiOjE2ODk2MDUwNjQsImlzcyI6Ind3dy5tbmdrYXJnby5jb20udHIiLCJhdWQiOiJpbnRlZ3JhdGlvbi1kZXZlbG9wZXJzIn0.vaTU6Ca7FME0HZkIUUCnJ3UpG9uYDbgTu90rzYqSeWI";
+	String customerNumber = "YOUR_CUSTOMER_NUMBER";
+	String password = "YOUR_PASSWORD";
+	String token = "";
 	String referenceId = "SIPARISNUMARANIZ1324";
 	String barcode = referenceId;
 	String shipmentId = "221629659534";
